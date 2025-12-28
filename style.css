@@ -1,0 +1,44 @@
+#page1 {
+    background-color: palevioletred;
+    #no1{
+        color: black;
+        background-color: red;
+    }
+    #yes1 {
+        color: black;
+        background-color: green;
+    }
+}
+#page2 {
+    background-color: palevioletred;
+      #no2{
+        color: black;
+        background-color: red;
+    }
+    #yes2 {
+        color: black;
+        background-color: green;
+    }
+}
+#page3 {
+    background-color: palevioletred;
+      #no3{
+        color: black;
+        background-color: red;
+    }
+    #yes3 {
+        color: black;
+        background-color: green;
+    }
+}
+#page4 {
+    background-color: palevioletred;
+    }
+    #yes4 {
+        color: black;
+        background-color: green;
+    }
+#page5 {
+    background-color: palevioletred;
+   
+    }
